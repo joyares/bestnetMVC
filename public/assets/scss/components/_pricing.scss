@@ -1,0 +1,607 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+@use "../abstracts/common" as *;
+
+/************
+17. Pricing
+ *************/
+.bestnet-pricing-1-area {
+  position: relative;
+}
+.bestnet-pricing-1-area .pricing-1-bg-shape-1 {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  height: 100%;
+  transform: translateX(-50%);
+}
+.bestnet-pricing-1-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 0 70px;
+}
+@media only screen and (min-width: 1200px) and (max-width: 1399px) {
+  .bestnet-pricing-1-content {
+    padding: 0 30px;
+  }
+}
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+  .bestnet-pricing-1-content {
+    padding: 0 0px;
+  }
+}
+@media (max-width: 767px) {
+  .bestnet-pricing-1-content {
+    justify-content: center;
+    padding: 0 0px;
+  }
+}
+@media only screen and (min-width: 576px) and (max-width: 767px) {
+  .bestnet-pricing-1-content {
+    padding: 0 70px;
+  }
+}
+.bestnet-pricing-1-box {
+  background: var(--clr-common-white);
+  box-shadow: 0px 30px 60px rgba(8, 8, 33, 0.1);
+  border-radius: 10px;
+  width: 370px;
+  padding: 50px 40px;
+  -webkit-transition: all 0.3s linear 0s;
+  -moz-transition: all 0.3s linear 0s;
+  -ms-transition: all 0.3s linear 0s;
+  -o-transition: all 0.3s linear 0s;
+  transition: all 0.3s linear 0s;
+}
+@media only screen and (min-width: 1400px) and (max-width: 1599px) {
+  .bestnet-pricing-1-box {
+    width: 330px;
+  }
+}
+@media only screen and (min-width: 1200px) and (max-width: 1399px) {
+  .bestnet-pricing-1-box {
+    width: 355px;
+  }
+}
+@media only screen and (min-width: 1200px) and (max-width: 1399px) {
+  .bestnet-pricing-1-box {
+    width: 340px;
+  }
+}
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+  .bestnet-pricing-1-box {
+    width: 355px;
+  }
+}
+@media (max-width: 767px) {
+  .bestnet-pricing-1-box {
+    width: 289px;
+    padding: 50px 30px;
+  }
+}
+@media only screen and (min-width: 576px) and (max-width: 767px) {
+  .bestnet-pricing-1-box {
+    width: 339px;
+    padding: 50px 40px;
+  }
+}
+.bestnet-pricing-1-box-icon {
+  margin-top: -87px;
+}
+.bestnet-pricing-1-box-icon .icon {
+  display: inline-block;
+  width: 74px;
+  height: 74px;
+  background-color: var(--clr-theme-primary);
+  border-radius: 50%;
+  line-height: 74px;
+  text-align: center;
+  -webkit-transition: all 0.3s linear 0s;
+  -moz-transition: all 0.3s linear 0s;
+  -ms-transition: all 0.3s linear 0s;
+  -o-transition: all 0.3s linear 0s;
+  transition: all 0.3s linear 0s;
+}
+.bestnet-pricing-1-box-icon .icon:not(:last-child) {
+  margin-right: 8px;
+}
+.bestnet-pricing-1-box-title span {
+  display: inline-block;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 20px;
+  color: var(--clr-theme-secondary);
+  line-height: 13px;
+  margin-bottom: 13px;
+}
+.bestnet-pricing-1-box-title h6 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 0;
+}
+.bestnet-pricing-1-box-price {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  grid-gap: 8px;
+}
+.bestnet-pricing-1-box-price h2 {
+  font-size: 64px;
+  font-weight: 700;
+  margin: 0;
+}
+.bestnet-pricing-1-box-price .date-wrap .date {
+  display: block;
+  font-size: 30px;
+  line-height: 20px;
+  font-weight: 400;
+  margin-bottom: 5px;
+}
+.bestnet-pricing-1-box-price .date-wrap .mounth {
+  font-size: 16px;
+  display: block;
+  line-height: 18px;
+  font-weight: 400;
+  color: #525264;
+}
+.bestnet-pricing-1-box-feature {
+  text-align: left;
+}
+.bestnet-pricing-1-box-feature ul {
+  list-style: none;
+}
+.bestnet-pricing-1-box-feature ul li {
+  font-size: 16px;
+  font-weight: 400;
+  text-transform: capitalize;
+  line-height: 22px;
+  position: relative;
+  opacity: 0.7;
+  padding-left: 20px;
+}
+.bestnet-pricing-1-box-feature ul li:not(:last-child) {
+  margin-bottom: 15px;
+}
+.bestnet-pricing-1-box-feature ul li::after {
+  position: absolute;
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--clr-theme-secondary);
+  top: 6px;
+  left: 4px;
+}
+.bestnet-pricing-1-box-btn .bestnet-btn-2 {
+  height: 50px;
+  line-height: 50px;
+  width: 100%;
+}
+.bestnet-pricing-1-box:hover {
+  box-shadow: none;
+}
+
+.bestnet-pricing-2-area {
+  position: relative;
+}
+.bestnet-pricing-2-area .pricing-2-bg-shape-1 {
+  position: absolute;
+  bottom: 105px;
+  left: 0;
+  width: 100%;
+  right: 0;
+}
+.bestnet-pricing-2-area .pricing-2-bg-shape-1 img {
+  width: 100%;
+}
+@media only screen and (min-width: 992px) and (max-width: 1199px),
+  only screen and (min-width: 768px) and (max-width: 991px),
+  (max-width: 767px) {
+  .bestnet-pricing-2-area .pricing-2-bg-shape-1 {
+    bottom: 50%;
+  }
+}
+.bestnet-pricing-2-title-wrap .bestnet-title-2 {
+  font-family: "Li Sabbir Ashalota" !important;
+  font-weight: 400;
+  margin-bottom: 0;
+}
+.bestnet-pricing-2-box {
+  position: relative;
+  background: var(--clr-common-white);
+  border: 2px solid var(--clr-theme-secondary);
+  border-radius: 10px;
+  padding: 35px 40px;
+  overflow: hidden;
+  -webkit-transition: all 0.3s linear 0s;
+  -moz-transition: all 0.3s linear 0s;
+  -ms-transition: all 0.3s linear 0s;
+  -o-transition: all 0.3s linear 0s;
+  transition: all 0.3s linear 0s;
+  margin-bottom: 30px;
+}
+@media (max-width: 767px) {
+  .bestnet-pricing-2-box {
+    padding: 35px 25px;
+  }
+}
+@media only screen and (min-width: 576px) and (max-width: 767px) {
+  .bestnet-pricing-2-box {
+    padding: 35px 40px;
+  }
+}
+.bestnet-pricing-2-box:is(.active) {
+  border-color: var(--clr-theme-primary);
+  box-shadow: 0px 20px 120px rgba(8, 8, 33, 0.3);
+}
+.bestnet-pricing-2-box:is(.active)::after {
+  opacity: 1;
+  visibility: visible;
+  transform: scale(1);
+}
+.bestnet-pricing-2-box:is(.active) .box-bg-shape {
+  left: -3px;
+  top: -3px;
+  opacity: 1;
+  visibility: visible;
+}
+.bestnet-pricing-2-box:is(.active)
+  .bestnet-pricing-2-box-icon-wrap
+  .icon:nth-child(1) {
+  color: var(--clr-body-heading);
+  background-color: var(--clr-common-white);
+}
+.bestnet-pricing-2-box:is(.active) .bestnet-pricing-2-box-title-wrap span {
+  color: var(--clr-common-white);
+}
+.bestnet-pricing-2-box:is(.active) .bestnet-pricing-2-box-price {
+  color: var(--clr-common-white);
+}
+.bestnet-pricing-2-box:is(.active) .bestnet-pricing-2-box-price span {
+  color: var(--clr-common-white);
+}
+.bestnet-pricing-2-box:is(.active) .bestnet-pricing-2-box-feature ul li {
+  color: var(--clr-common-white);
+  opacity: 1;
+}
+.bestnet-pricing-2-box:is(.active) .bestnet-pricing-2-box-feature ul li i {
+  color: var(--clr-common-white);
+}
+.bestnet-pricing-2-box:is(.active)
+  .bestnet-pricing-2-box-feature
+  ul
+  li.disable {
+  opacity: 0.3;
+}
+.bestnet-pricing-2-box:is(.active) .bestnet-pricing-2-box-btn .bestnet-btn-2 {
+  background-color: var(--clr-common-white);
+  border-color: var(--clr-common-white);
+  color: var(--clr-theme-primary);
+}
+.bestnet-pricing-2-box:is(.active)
+  .bestnet-pricing-2-box-btn
+  .bestnet-btn-2:hover {
+  border-color: var(--clr-theme-secondary);
+  color: var(--clr-common-white);
+}
+.bestnet-pricing-2-box:hover {
+  border-color: var(--clr-theme-primary);
+  box-shadow: 0px 20px 120px rgba(8, 8, 33, 0.3);
+}
+.bestnet-pricing-2-box:hover::after {
+  opacity: 1;
+  visibility: visible;
+  transform: scale(1);
+}
+.bestnet-pricing-2-box:hover .box-bg-shape {
+  left: -3px;
+  top: -3px;
+  opacity: 1;
+  visibility: visible;
+}
+.bestnet-pricing-2-box:hover
+  .bestnet-pricing-2-box-icon-wrap
+  .icon:nth-child(1) {
+  background-color: var(--clr-common-white);
+}
+.bestnet-pricing-2-box:hover .bestnet-pricing-2-box-title-wrap span {
+  color: var(--clr-common-white);
+}
+.bestnet-pricing-2-box:hover .bestnet-pricing-2-box-price {
+  color: var(--clr-common-white);
+}
+.bestnet-pricing-2-box:hover .bestnet-pricing-2-box-price span {
+  color: var(--clr-common-white);
+}
+.bestnet-pricing-2-box:hover .bestnet-pricing-2-box-feature ul li {
+  color: var(--clr-common-white);
+  opacity: 1;
+}
+.bestnet-pricing-2-box:hover .bestnet-pricing-2-box-feature ul li i {
+  color: var(--clr-common-white);
+}
+.bestnet-pricing-2-box:hover .bestnet-pricing-2-box-feature ul li.disable {
+  opacity: 0.3;
+}
+.bestnet-pricing-2-box:hover .bestnet-pricing-2-box-btn .bestnet-btn-2 {
+  background-color: var(--clr-common-white);
+  border-color: var(--clr-common-white);
+}
+.bestnet-pricing-2-box:hover .bestnet-pricing-2-box-btn .bestnet-btn-2:hover {
+  border-color: var(--clr-theme-secondary);
+}
+.bestnet-pricing-2-box::after {
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-color: var(--clr-theme-primary);
+  top: 0;
+  left: 0;
+  transform: translateY(0);
+  transform-origin: left;
+  opacity: 0;
+  visibility: hidden;
+  -webkit-transition: all 0.3s linear 0s;
+  -moz-transition: all 0.3s linear 0s;
+  -ms-transition: all 0.3s linear 0s;
+  -o-transition: all 0.3s linear 0s;
+  transition: all 0.3s linear 0s;
+}
+.bestnet-pricing-2-box .box-bg-shape {
+  position: absolute;
+  left: -40px;
+  top: -40px;
+  z-index: 1;
+  opacity: 0;
+  visibility: hidden;
+  -webkit-transition: all 0.3s linear 0s;
+  -moz-transition: all 0.3s linear 0s;
+  -ms-transition: all 0.3s linear 0s;
+  -o-transition: all 0.3s linear 0s;
+  transition: all 0.3s linear 0s;
+}
+.bestnet-pricing-2-box-icon-wrap {
+  position: relative;
+  z-index: 1;
+}
+.bestnet-pricing-2-box-icon-wrap .icon {
+  display: inline-block;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  line-height: 54px;
+  text-align: center;
+  background-color: var(--clr-common-white);
+  box-shadow: 0px 4px 14px rgba(8, 8, 33, 0.1);
+  -webkit-transition: all 0.3s linear 0s;
+  -moz-transition: all 0.3s linear 0s;
+  -ms-transition: all 0.3s linear 0s;
+  -o-transition: all 0.3s linear 0s;
+  transition: all 0.3s linear 0s;
+  margin: 0 9px;
+}
+.bestnet-pricing-2-box-icon-wrap .icon:nth-child(1) {
+  color: var(--clr-common-white);
+  background-color: var(--clr-theme-secondary);
+  box-shadow: none;
+}
+.bestnet-pricing-2-box-title-wrap {
+  position: relative;
+  z-index: 1;
+  padding-top: 20px;
+}
+.bestnet-pricing-2-box-title-wrap span {
+  display: inline-block;
+  font-weight: 800;
+  text-transform: capitalize;
+  font-size: 36px;
+  color: var(--clr-theme-secondary);
+  line-height: 13px;
+  margin-bottom: 20px;
+}
+.bestnet-pricing-2-box-title-wrap .bestnet-pricing-2-box-price {
+  font-size: 40px;
+  font-weight: 800;
+  color: var(--clr-theme-primary);
+  -webkit-transition: all 0.3s linear 0s;
+  -moz-transition: all 0.3s linear 0s;
+  -ms-transition: all 0.3s linear 0s;
+  -o-transition: all 0.3s linear 0s;
+  transition: all 0.3s linear 0s;
+  margin-bottom: -8px;
+}
+
+// .bestnet-pricing-2-box-title-wrap .bestnet-pricing-2-box-price span {
+//   display: inline-block;
+//   font-weight: 900;
+//   font-size: 40px;
+//   color: var(--clr-theme-primary);
+//   text-transform: lowercase;
+//   -webkit-transition: all 0.3s linear 0s;
+//   -moz-transition: all 0.3s linear 0s;
+//   -ms-transition: all 0.3s linear 0s;
+//   -o-transition: all 0.3s linear 0s;
+//   transition: all 0.3s linear 0s;
+// }
+
+.bestnet-pricing-2-box-title-wrap .bestnet-pricing-2-box-price-vat{
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--clr-body-heading);
+  margin-bottom: 24px;
+}
+.bestnet-pricing-2-box-feature {
+  text-align: left;
+  position: relative;
+  z-index: 1;
+}
+.bestnet-pricing-2-box-feature ul {
+  list-style: none;
+}
+.bestnet-pricing-2-box-feature ul li {
+  font-size: 15px;
+  font-weight: 400;
+  text-transform: capitalize;
+  line-height: 22px;
+  position: relative;
+  opacity: 0.7;
+  color: var(--clr-body-heading);
+  -webkit-transition: all 0.3s linear 0s;
+  -moz-transition: all 0.3s linear 0s;
+  -ms-transition: all 0.3s linear 0s;
+  -o-transition: all 0.3s linear 0s;
+  transition: all 0.3s linear 0s;
+}
+.bestnet-pricing-2-box-feature ul li:not(:last-child) {
+  margin-bottom: 15px;
+}
+.bestnet-pricing-2-box-feature ul li i {
+  color: var(--clr-theme-primary);
+  display: inline-block;
+  margin-right: 10px;
+}
+.bestnet-pricing-2-box-feature ul li:is(.disable) {
+  opacity: 0.3;
+}
+.bestnet-pricing-2-box-feature ul li:is(.disable) i {
+  color: var(--clr-body-heading);
+}
+.bestnet-pricing-2-box-btn .bestnet-btn-2 {
+  font-size: 16px;
+  font-weight: 600;
+  height: 50px;
+  line-height: 50px;
+  width: 100%;
+  color: var(--clr-theme-primary);
+  border-color: 2px solid var(--clr-theme-primary);
+}
+.bestnet-pricing-2-box-btn .bestnet-btn-2::before {
+  background-color: var(--clr-theme-secondary);
+}
+
+.bestnet-pricing-1-box.active .bestnet-pricing-1-box-btn a {
+  border-color: transparent;
+  background-color: var(--clr-theme-primary);
+  color: var(--clr-common-white);
+}
+
+.bestnet-pricing-wrapper-main-1 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+@media only screen and (min-width: 1200px) and (max-width: 1399px) {
+  .bestnet-pricing-wrapper-main-1 {
+    padding: 0 30px;
+  }
+}
+.bestnet-pricing-wrapper-main-1 .bestnet-flex-item.item-1 {
+  flex: 0 0 27.749%;
+}
+@media only screen and (min-width: 1400px) and (max-width: 1599px) {
+  .bestnet-pricing-wrapper-main-1 .bestnet-flex-item.item-1 {
+    flex: 0 0 28.749%;
+  }
+}
+@media only screen and (min-width: 992px) and (max-width: 1199px),
+  only screen and (min-width: 768px) and (max-width: 991px) {
+  .bestnet-pricing-wrapper-main-1 .bestnet-flex-item.item-1 {
+    flex: 0 0 50%;
+  }
+}
+@media (max-width: 767px) {
+  .bestnet-pricing-wrapper-main-1 .bestnet-flex-item.item-1 {
+    flex: 0 0 100%;
+  }
+}
+.bestnet-pricing-wrapper-main-1 .bestnet-flex-item.item-2 {
+  flex: 0 0 45.0266%;
+}
+@media only screen and (min-width: 1400px) and (max-width: 1599px) {
+  .bestnet-pricing-wrapper-main-1 .bestnet-flex-item.item-2 {
+    flex: 0 0 41.0266%;
+  }
+}
+@media only screen and (min-width: 1200px) and (max-width: 1399px) {
+  .bestnet-pricing-wrapper-main-1 .bestnet-flex-item.item-2 {
+    flex: 0 0 37.0266%;
+  }
+}
+@media only screen and (min-width: 992px) and (max-width: 1199px),
+  only screen and (min-width: 768px) and (max-width: 991px) {
+  .bestnet-pricing-wrapper-main-1 .bestnet-flex-item.item-2 {
+    order: 3;
+    flex: 0 0 100%;
+  }
+}
+@media (max-width: 767px) {
+  .bestnet-pricing-wrapper-main-1 .bestnet-flex-item.item-2 {
+    flex: 0 0 100%;
+  }
+}
+.bestnet-pricing-wrapper-main-1 .bestnet-flex-item.item-3 {
+  flex: 0 0 27.2244%;
+}
+@media only screen and (min-width: 1400px) and (max-width: 1599px) {
+  .bestnet-pricing-wrapper-main-1 .bestnet-flex-item.item-3 {
+    flex: 0 0 28.749%;
+  }
+}
+@media only screen and (min-width: 992px) and (max-width: 1199px),
+  only screen and (min-width: 768px) and (max-width: 991px) {
+  .bestnet-pricing-wrapper-main-1 .bestnet-flex-item.item-3 {
+    flex: 0 0 50%;
+  }
+}
+@media (max-width: 767px) {
+  .bestnet-pricing-wrapper-main-1 .bestnet-flex-item.item-3 {
+    flex: 0 0 100%;
+  }
+}
+
+@media only screen and (min-width: 1200px) and (max-width: 1399px),
+  only screen and (min-width: 992px) and (max-width: 1199px),
+  only screen and (min-width: 768px) and (max-width: 991px),
+  (max-width: 767px) {
+  .bestnet-flex-item.pt-185.pb-150 {
+    padding-top: 150px;
+    padding-bottom: 110px;
+  }
+}
+
+.bestnet-subtitle-2 {
+  font-family: "Li Sabbir Ashalota" !important;
+  font-size: 42px;
+  font-weight: 400;
+  text-transform: uppercase;
+  // letter-spacing: 4.4px;
+  color: var(--clr-theme-primary);
+  margin-bottom: 10px;
+}
+.bestnet-subtitle-2 span {
+  color: var(--clr-body-heading);
+  display: inline-block;
+  margin-right: 2px;
+}
+
+.bestnet-subtitle-2 span > svg {
+  width: 46px;
+  height: 36px;
+}
+
+.bestnet-package-subtitle {
+  display: inline-block;
+  font-family: "Li Sabbir Ashalota";
+  font-weight: 400;
+  font-size: 24px;
+  color: var(--clr-body-heading);
+  line-height: 32px;
+  margin-top: 16px;
+  margin-bottom: 28px;
+}
+
+.bestnet-package-subtitle span {
+  color: var(--clr-theme-secondary);
+}

@@ -1,0 +1,85 @@
+/************
+32. Back To Top
+ *************/
+:root {
+  --clr-bg-blue: #080821;
+  --clr-common-white: #ffffff;
+  --clr-bg-light-blue: #234AD6;
+  --clr-theme-primary: #bf1424;
+  --clr-theme-secondary: #16B126;
+  --clr-body-text: #080821;
+  --clr-body-heading: #080821;
+  --clr-bg-gray-1: #F8F8F8;
+  --clr-bg-gray-12: #F5F5F5;
+}
+
+.progress-wrap {
+  position: fixed;
+  right: -100px;
+  bottom: 50px;
+  height: 46px;
+  width: 46px;
+  cursor: pointer;
+  display: block;
+  border-radius: 50px;
+  box-shadow: inset 0 0 0 2px #1a1a1a;
+  z-index: 99;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(15px);
+  transition: all 0.3s linear 0s;
+  background-color: #fff;
+}
+.progress-wrap::after {
+  position: absolute;
+  content: "\f176";
+  font-family: "Font Awesome 5 Pro";
+  text-align: center;
+  line-height: 46px;
+  font-size: 20px;
+  color: #878c8f;
+  left: 0;
+  top: 0;
+  height: 46px;
+  width: 46px;
+  cursor: pointer;
+  display: block;
+  z-index: 1;
+  transition: all 200ms linear;
+}
+.progress-wrap svg path {
+  fill: none;
+}
+.progress-wrap svg.progress-circle path {
+  stroke: #9a4441;
+  stroke-width: 4;
+  box-sizing: border-box;
+  transition: all 0.3s linear 0s;
+}
+.progress-wrap:is(.progress-wrap-dark) {
+  box-shadow: inset 0 0 0 2px #f6f8fa;
+  background-color: transparent;
+}
+.progress-wrap:is(.progress-wrap-dark)::after {
+  color: #f6f8fa;
+}
+.progress-wrap:is(.progress-wrap-dark) svg.progress-circle path {
+  stroke: #1a1a1a;
+}
+
+.progress-wrap.active-progress {
+  opacity: 1;
+  right: 50px;
+  visibility: visible;
+  transform: translateY(0);
+}
+@media (max-width: 767px) {
+  .progress-wrap.active-progress {
+    right: 15px;
+  }
+}
+@media only screen and (min-width: 576px) and (max-width: 767px) {
+  .progress-wrap.active-progress {
+    right: 30px;
+  }
+}/*# sourceMappingURL=back-to-top.css.map */

@@ -1,0 +1,236 @@
+/************
+04. Common Title
+ *************/
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+// section-title-1
+.bestnet-section-title-1 {
+  br {
+    @media #{$xs} {
+      display: none;
+    }
+  }
+  @media #{$xl} {
+    font-size: 45px;
+  }
+  @media #{$lg} {
+    font-size: 40px;
+  }
+  @media #{$md} {
+    font-size: 36px;
+  }
+  @media #{$xs} {
+    font-size: 30px;
+  }
+  @media #{$sm} {
+    font-size: 34px;
+  }
+}
+
+// section-title-2
+.bestnet-title-2 {
+  font-family: "Li Sabbir Ashalota";
+  font-size: 42px;
+  font-weight: 400;
+  text-transform: capitalize;
+  margin-bottom: 16px;
+  padding-left: 4px;
+  span {
+    display: inline-block;
+    color: var(--clr-theme-secondary);
+  }
+  br {
+    @media #{$xs} {
+      display: none;
+    }
+  }
+  @media #{$xl} {
+    font-size: 42px;
+  }
+  @media #{$lg} {
+    font-size: 36px;
+  }
+  @media #{$md} {
+    font-size: 30px;
+  }
+  @media #{$xs} {
+    font-size: 24px;
+  }
+  @media #{$sm} {
+    font-size: 18px;
+  }
+}
+
+// subtitle 1
+.bestnet-subtitle {
+  .content {
+    * {
+      display: inline-block;
+      rotate: -4deg;
+      text-decoration: none;
+    }
+    &:nth-child(2) {
+      margin-top: -10px;
+      margin-left: 20px;
+    }
+  }
+}
+
+.white-style {
+  * {
+    background-color: var(--clr-common-white);
+    color: var(--clr-bg-blue);
+    padding: 8px 13px;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+}
+.green-style {
+  * {
+    background-color: var(--clr-theme-secondary);
+    color: var(--clr-common-white);
+    padding: 8px 13px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+}
+
+// subtitle-2
+.bestnet-subtitle-2 {
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: var(--clr-body-heading);
+  margin-bottom: 10px;
+  span {
+    display: inline-block;
+    margin-right: 8px;
+  }
+}
+.bestnet-section-title-1 {
+  font-weight: 800;
+  font-size: 48px;
+  @media #{$xs} {
+    font-size: 32px;
+  }
+}
+
+.bestnet-home-about {
+  &-area {
+    position: relative;
+    .about-2-bg-shape-1 {
+      position: absolute;
+      z-index: -1;
+      left: 0;
+      bottom: 75px;
+      @media #{$md,$xs} {
+        bottom: unset;
+        top: 70px;
+        left: unset;
+        right: 0;
+      }
+    }
+  }
+  &-right {
+    margin-top: 20px;
+    &:is(.pl-70) {
+      @media #{$md,$xs} {
+        padding-left: 0;
+      }
+    }
+    @media #{$lg} {
+      margin-top: 0px;
+    }
+  }
+  &-title-wrap {
+    & p {
+      font-family: "TiroBangla Regular", serif;
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 36px;
+      opacity: 0.9;
+      margin-bottom: 0;
+      padding-left: 12px;
+      br {
+        @media #{$lg, $md, $xs} {
+          display: none;
+        }
+      }@media #{$lg, $md, $xs}{
+        font-size: 18px;
+      }
+    }
+  }
+  &-package {
+    &-item {
+      display: inline-flex;
+      align-items: end;
+      &:not(:last-child) {
+        margin-right: 68px;
+        @media #{$lg} {
+          margin-right: 40px;
+        }
+        @media #{$xs} {
+          margin-right: 40px;
+          margin-bottom: 30px;
+        }
+        @media #{$sm} {
+          margin-right: 68px;
+          margin-bottom: 0px;
+        }
+      }
+      .icon {
+        flex: 0 0 auto;
+        margin-right: 12px;
+      }
+      .title {
+        font-family: Li Sabbir Ashalota;
+        font-size: 24px;
+        font-weight: 400;
+        line-height: 1;
+        margin-bottom: 0;
+        span {
+          display: inline-block;
+          font-size: 16px;
+          font-weight: 400;
+          color: #6b6b7a;
+          text-transform: lowercase;
+        }
+        @media #{$lg} {
+            font-size: 18px;
+          }
+          @media #{$md} {
+            font-size: 16px;
+          }
+          @media #{$xs} {
+            font-size: 16px;
+          }
+          @media #{$sm} {
+            font-size: 16px;
+          }
+      }
+    }
+  }
+  &-subtitle {
+    font-family: "Li Sabbir Ashalota" !important;
+    font-size: 60px;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: var(--clr-theme-primary);
+    margin-bottom: 10px;
+    span {
+      color: var(--clr-body-heading);
+      display: inline-block;
+      margin-right: 2px;
+      > svg {
+        width: 46px;
+        height: 36px;
+      }
+    }
+  }
+}

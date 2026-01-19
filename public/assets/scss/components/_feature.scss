@@ -1,0 +1,89 @@
+/************
+12. Feature
+ *************/
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.bestnet-feature-1 {
+  &-item {
+    // 1. Base Properties for the item go FIRST
+    position: relative;
+    background-color: var(--clr-common-white);
+    box-shadow:
+      0px 10px 20px rgba(8, 8, 33, 0.1),
+      10px 10px 0px var(--clr-common-white);
+    border-radius: 6px;
+    border: 1px solid transparent;
+    @include transition(0.3s);
+
+    // 2. States (Hovers) come after properties
+    &:hover {
+      border-color: var(--clr-theme-primary);
+    }
+
+    // 3. Nested child elements come LAST
+    &-price {
+      position: absolute;
+      left: 20px;
+      top: -15px;
+      span {
+        font-size: 16px;
+        padding: 5px 17px;
+      }
+    }
+
+    &-content {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 40px 40px;
+
+      @media #{$lg} {
+        padding: 40px 30px;
+      }
+      @media #{$xs} {
+        padding: 35px 25px;
+      }
+      @media #{$sm} {
+        padding: 40px 30px;
+      }
+
+      &-icon {
+        flex: 0 0 auto;
+        border: 1px solid rgba(8, 8, 33, 0.1);
+        width: 80px;
+        height: 80px;
+        text-align: center;
+        line-height: 75px;
+        border-radius: 50%;
+        @include transition(0.3s);
+      }
+
+      &-text {
+        .title {
+          font-weight: 600;
+          line-height: 1.5;
+          margin-bottom: 4px;
+          a {
+            text-decoration: none;
+            &:hover {
+              color: var(--clr-theme-primary);
+            }
+          }
+        }
+        .subtitle {
+          margin: 0;
+          opacity: 0.6;
+        }
+      }
+    }
+  }
+}
+
+.hr-bestnet-feature-bg-pos {
+  background-position: 50% 54%;
+}
+
+.content.green-style a:hover {
+  color: var(--clr-common-white);
+}
