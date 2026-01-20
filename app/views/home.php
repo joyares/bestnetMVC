@@ -951,25 +951,6 @@
         <!-- testimonial-end -->
 
         </div>
-
-        <!-- form -->
-
-        <div>
-            <h2>Submit Your Info</h2>
-
-<?php if (!empty($data)) : ?>
-    <p style="color:green"><?= $data ?></p>
-<?php endif; ?>
-
-<form method="POST">
-    <input type="text" name="phone" placeholder="Phone Number" required><br><br>
-    <textarea name="address" placeholder="Address" required></textarea><br><br>
-    <button type="submit">Submit</button>
-</form>
-        </div>
-         
-
-
-
+       
     </main>
 <?php require_once 'includes/footer.php'; ?>

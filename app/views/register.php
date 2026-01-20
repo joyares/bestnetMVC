@@ -1,6 +1,0 @@
-<form method="POST">
-    <input name="name" placeholder="Name"><br>
-    <input name="email" placeholder="Email"><br>
-    <input type="password" name="password" placeholder="Password"><br>
-    <button>Register</button>
-</form>
