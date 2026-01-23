@@ -12,7 +12,7 @@
                         <div class="swiper-wrapper">
 
                             <div class="swiper-slide">
-                                <div class="bestnet-hero-2-inner-content bg-default" data-background="<?php echo URLROOT; ?>/public/assets/images/hero/bestnet-slider-1-1600.webp">
+                                <div class="bestnet-hero-2-inner-content bg-default" data-background="<?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-1-1600.webp">
                                     <div class="container container-2">
                                         <div class="row">
                                             <div class="col-xxl-12">
@@ -39,7 +39,7 @@
                             </div>
 
                             <div class="swiper-slide">
-                                <div class="bestnet-hero-2-inner-content bg-default" data-background="<?php echo URLROOT; ?>/public/assets/images/hero/bestnet-slider-2-1600.webp">
+                                <div class="bestnet-hero-2-inner-content bg-default" data-background="<?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-2-1600.webp">
                                     <div class="container container-2">
                                         <div class="row">
                                             <div class="col-xxl-12">
@@ -70,7 +70,7 @@
                             </div>
                             
                             <div class="swiper-slide">
-                                <div class="bestnet-hero-2-inner-content bg-default" data-background="<?php echo URLROOT; ?>/public/assets/images/hero/bestnet-slider-3-1600.webp">
+                                <div class="bestnet-hero-2-inner-content bg-default" data-background="<?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-3-1600.webp">
                                     <div class="container container-2">
                                         <div class="row">
                                             <div class="col-xxl-12">
@@ -101,7 +101,7 @@
                             </div>
 
                             <div class="swiper-slide">
-                                <div class="bestnet-hero-2-inner-content bg-default " data-background="assets/images/hero/bestnet-slider-1-1600.webp">
+                                <div class="bestnet-hero-2-inner-content bg-default" data-background="<?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-4-1600.webp">
                                     <div class="container container-2">
                                         <div class="row">
                                             <div class="col-xxl-12">
@@ -109,15 +109,20 @@
                                                     <div class="bestnet-hero-2-inner-title-wrap mb-40 "  data-animation="fadeInUp" data-delay="0.3s">
                                                         <div class="bestnet-hero-2-inner-subtitle-wrap">
                                                             <div class="icon">
-                                                                <img src="assets/images/icon/red-wifi.png" alt="icon">                                                                
+                                                                <svg width="30" height="22" viewBox="0 0 30 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                    <path d="M29.5884 5.45717C27.6005 3.72936 25.3589 2.3843 22.9209 1.45361C20.4075 0.490829 17.7352 0 15 0C12.2583 0 9.5925 0.490829 7.0725 1.45361C4.64109 2.3843 2.39953 3.72322 0.398906 5.45717C0.145781 5.66105 0 5.96074 0 6.27317C0 6.54738 0.10125 6.78949 0.285 6.98063L2.36812 9.13556C2.43141 9.19927 2.50125 9.24411 2.58328 9.28233C2.88094 9.40362 3.26719 9.37153 3.53953 9.19314C3.55875 9.18039 3.5775 9.16104 3.59672 9.1483C5.00859 7.93727 6.55359 6.96789 8.20641 6.26704C10.3594 5.35523 12.645 4.88988 15.0005 4.88988C17.3559 4.88988 19.6416 5.35523 21.788 6.26704C23.4408 6.96836 24.9727 7.91792 26.3784 9.12942C26.5936 9.28894 26.8153 9.3654 27.037 9.3654C27.2269 9.3654 27.4172 9.30782 27.6384 9.14877C27.6703 9.12989 27.6956 9.10394 27.727 9.07232L29.6836 7.00659C29.8922 6.7961 30 6.54738 30 6.27317C30 5.96074 29.8542 5.66105 29.5884 5.45717Z" fill="white"/>
+                                                                    <path d="M19.8376 9.07184C16.7603 7.95001 13.24 7.95001 10.1626 9.07184C8.66826 9.62025 7.28779 10.4108 6.04045 11.4368C5.83795 11.609 5.71138 11.8257 5.67342 12.0678C5.65467 12.1697 5.66685 12.2783 5.69873 12.3736C5.7367 12.4822 5.8192 12.6733 5.90779 12.8517C5.9331 12.9093 5.97107 12.9602 6.0156 13.0046L8.0542 15.102C8.11748 15.1723 8.19998 15.2233 8.28857 15.2549C8.61154 15.3696 8.99779 15.3124 9.25748 15.1147C10.9103 13.8079 12.8983 13.1132 15.0006 13.1132C17.1029 13.1132 19.0783 13.8017 20.7372 15.1086C20.9144 15.2426 21.1361 15.3191 21.3578 15.3191C21.4783 15.3191 21.5983 15.3002 21.7122 15.2553C21.8008 15.2232 21.8767 15.1723 21.9465 15.1024L24.1122 12.8456C24.1567 12.8073 24.1881 12.7564 24.22 12.7054C24.2959 12.5586 24.3404 12.393 24.3404 12.2273C24.3404 11.9404 24.2139 11.66 23.9734 11.4495C22.7186 10.4169 21.3254 9.62025 19.8376 9.07184Z" fill="white"/>
+                                                                    <path d="M18.2545 17.3211C17.2982 16.6901 16.1648 16.3583 14.9873 16.3583C13.8224 16.3583 12.7078 16.6835 11.7262 17.3272C11.4604 17.5184 11.2954 17.8308 11.2954 18.156C11.2954 18.3599 11.3526 18.551 11.4665 18.7171C11.4918 18.762 11.5243 18.7912 11.5617 18.8384C12.4987 20.0239 14.2274 21.6432 14.2274 21.6432C14.4932 21.9429 14.7974 22 14.9999 22C15.2849 22 15.5507 21.8787 15.7345 21.6814L18.4949 18.736C18.5521 18.685 18.5901 18.6213 18.6215 18.551C18.6721 18.4236 18.6974 18.2895 18.6974 18.156C18.6979 17.8313 18.5395 17.5188 18.2545 17.3211Z" fill="#FFBB00"/>
+                                                                    </svg>
                                                             </div>
-                                                            <p class="wow">TEST</p>
+                                                            <p class="wow">24/7 Always Online</p>
                                                         </div>
-                                                        <h1 class="bestnet-hero-2-title"  data-animation="fadeInUp" data-delay="0.5s">TEST</h1>
-                                                        <p class="bestnet-hero-2-inner-p"  data-animation="fadeInUp" data-delay="0.7s">TEST</p>
+                                                        <h1 class="bestnet-hero-2-title"  data-animation="fadeInUp" data-delay="0.5s">EASY PAYMENT</h1>
+                                                        <p class="bestnet-hero-2-inner-p"  data-animation="fadeInUp" data-delay="0.7s">Streaming TV without a TV Box</p>
                                                     </div>
                                                     <div class="bestnet-hero-2-inner-btn-wrap"  data-animation="fadeInUp" data-delay="0.8s">
                                                         <a class="bestnet-btn-1" href="ftp.php">Live TV<i class="fal fa-arrow-right"></i></a>
+
                                                     </div>
                                                 </div>
                                             </div>
@@ -125,8 +130,7 @@
                                     </div>
                                 </div>
                             </div>
-
-
+                            
                         </div>
                     </div>
                 </div>

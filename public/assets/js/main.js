@@ -590,10 +590,14 @@ var swiper = new Swiper(".about_1_slide_active", {
 
 
 // pricing-2-active
+// $(".bestnet-pricing-2-box").on("mouseover", function(){
+// 	var current_class = document.getElementsByClassName("bestnet-pricing-2-box active");
+// 	current_class[0].className = current_class[0].className.replace(" active", "");
+// 	this.className += " active";
+// });
 $(".bestnet-pricing-2-box").on("mouseover", function(){
-	var current_class = document.getElementsByClassName("bestnet-pricing-2-box active");
-	current_class[0].className = current_class[0].className.replace(" active", "");
-	this.className += " active";
+    $(".bestnet-pricing-2-box").removeClass("active");
+    $(this).addClass("active");
 });
 
 // product-details-slider

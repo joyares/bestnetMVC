@@ -58,28 +58,36 @@
         ?>
 
         <link rel="preload" as="image" 
-      href="<?php echo URLROOT; ?>/public/assets/images/hero/bestnet-slider-1-1600.webp" 
+      href="<?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-1-1600.webp" 
       imagesrcset="
-          <?php echo URLROOT; ?>/public/assets/images/hero/bestnet-slider-1-400.webp 400w,
-          <?php echo URLROOT; ?>/public/assets/images/hero/bestnet-slider-1-800.webp 800w,
-          <?php echo URLROOT; ?>/public/assets/images/hero/bestnet-slider-1-1200.webp 1200w,
-          <?php echo URLROOT; ?>/public/assets/images/hero/bestnet-slider-1-1600.webp 1600w" 
+          <?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-1-400.webp 400w,
+          <?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-1-800.webp 800w,
+          <?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-1-1200.webp 1200w,
+          <?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-1-1600.webp 1600w" 
       imagesizes="100vw">
         <link rel="preload" as="image" 
-      href="<?php echo URLROOT; ?>/public/assets/images/hero/bestnet-slider-2-1600.webp" 
+      href="<?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-2-1600.webp" 
       imagesrcset="
-          <?php echo URLROOT; ?>/public/assets/images/hero/bestnet-slider-2-400.webp 400w,
-          <?php echo URLROOT; ?>/public/assets/images/hero/bestnet-slider-2-800.webp 800w,
-          <?php echo URLROOT; ?>/public/assets/images/hero/bestnet-slider-2-1200.webp 1200w,
-          <?php echo URLROOT; ?>/public/assets/images/hero/bestnet-slider-2-1600.webp 1600w" 
+          <?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-2-400.webp 400w,
+          <?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-2-800.webp 800w,
+          <?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-2-1200.webp 1200w,
+          <?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-2-1600.webp 1600w" 
       imagesizes="100vw">
         <link rel="preload" as="image" 
-      href="<?php echo URLROOT; ?>/public/assets/images/hero/bestnet-slider-3-1600.webp" 
+      href="<?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-3-1600.webp" 
       imagesrcset="
-          <?php echo URLROOT; ?>/public/assets/images/hero/bestnet-slider-3-400.webp 400w,
-          <?php echo URLROOT; ?>/public/assets/images/hero/bestnet-slider-3-800.webp 800w,
-          <?php echo URLROOT; ?>/public/assets/images/hero/bestnet-slider-3-1200.webp 1200w,
-          <?php echo URLROOT; ?>/public/assets/images/hero/bestnet-slider-3-1600.webp 1600w" 
+          <?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-3-400.webp 400w,
+          <?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-3-800.webp 800w,
+          <?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-3-1200.webp 1200w,
+          <?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-3-1600.webp 1600w" 
+      imagesizes="100vw">
+      <link rel="preload" as="image" 
+      href="<?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-4-1600.webp" 
+      imagesrcset="
+          <?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-4-400.webp 400w,
+          <?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-4-800.webp 800w,
+          <?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-4-1200.webp 1200w,
+          <?php echo URLROOT; ?>/assets/images/hero/bestnet-slider-4-1600.webp 1600w" 
       imagesizes="100vw">
         <?php
             endif;
