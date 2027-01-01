@@ -35,7 +35,7 @@
                                             </svg>
                                     </div>
                                     <div class="content">
-                                        <p class="wow" data-splitting="" ><a href="tel:+12328723550044">01619 888 111</a></p>
+                                        <p class="wow" data-splitting="" ><a href="tel:+8801619888111">01619 888 111</a></p>
                                         <h6 class="wow" data-splitting="" >Call Now</h6>
                                     </div>
                                 </div>
@@ -49,7 +49,7 @@
                                             </svg>
                                     </div>
                                     <div class="content">
-                                        <p class="wow" data-splitting=""><a href="mailto:Example@gmail.com">info@bestnet.com.bd</a></p>
+                                        <p class="wow" data-splitting=""><a href="mailto:info@bestnet.com.bd">info@bestnet.com.bd</a></p>
                                         <h6 class="wow" data-splitting="">Our Email</h6>
                                     </div>
                                 </div>
