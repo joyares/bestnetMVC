@@ -418,7 +418,7 @@
                                 </div>
                                 <div class="bestnet-pricing-2-box-feature mb-55 wow fadeInUp" data-wow-delay=".3s">
                                     <ul>
-                                        <li><i class="fal fa-check"></i>Internet : 40 Mbps</li>
+                                        <li><i class="fal fa-check"></i>Internet : 100 Mbps</li>
                                         <li><i class="fal fa-check"></i>Facebook : Unlimited</li>
                                         <li><i class="fal fa-check"></i>Youtube  : Unlimited</li>
                                         <li><i class="fal fa-check"></i>BDIX     : Unlimited</li>

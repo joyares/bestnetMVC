@@ -15,7 +15,8 @@
         <meta property="og:description" content="BestNet offers the fastest & most reliable broadband in Shibganj, Bogura. Enjoy unlimited high-speed internet for home, business, and gaming. 24/7 support. Check packages now!">
 
         <title><?php echo htmlspecialchars($pageTitle); ?></title>
-        <link rel="canonical" href="https://bestnetcom.bd/<?php echo basename($_SERVER['PHP_SELF']); ?>">
+        <?php $route = trim($_GET['url'] ?? '', '/'); ?>
+        <link rel="canonical" href="https://bestnet.com.bd/<?php echo in_array($route, ['packages', 'ftp', 'about', 'contact'], true) ? $route : ''; ?>">
         <link rel="shortcut icon" type="image/x-icon" href="assets/images/fab/favicon.ico">
 
 		<!-- packages -->
